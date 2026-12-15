@@ -22,6 +22,30 @@
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `gatekeeper/` | 五维验收检查包（可复现性/正确性/收敛性/实用性/对比性） |
+| `examples/` | `pass_example` / `fail_example` 两份验收配置 |
+| `tools/` | 对抗自测：全过必须过、全拦必须拦 |
+| `docs/` | 立项说明书、数据纪律、复用矩阵等治理文档 |
+| `templates/` | 预注册模板、阶段门评审表 |
+| `ledger/` | 追加式台账：每条判定的五态结论与原始文件哈希，只追加不改写 |
+| `patents/` | 专利判定说明（不立/模板/草案） |
+
+## 复现命令
+
+```bash
+# 对抗自测（与 CI 一致）
+python3 tools/selftest.py
+
+# 对一份配置直接出五维判定
+python3 gatekeeper/checks.py examples/pass_example/config.json
+```
+
+未在本机验证：无。
+
 ## 🔗 关联项目
 
 | 项目 | 关系 |

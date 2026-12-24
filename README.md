@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 35 次提交 · **千界花园 H10 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-gatekeeper/commits/main) · **千界花园 H10 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把 PFE 五维验收表（可复现性/正确性/收敛性/实用性/对比性）做成 **CI 可执行的检查器**：任何数字孪生、AI 势函数、热学代理没过闸，不得进入优化循环或作为专利实施例。
 
@@ -50,11 +50,11 @@ python3 gatekeeper/checks.py examples/pass_example/config.json
 
 | 项目 | 关系 |
 |---|---|
-| [garden-fcf](https://github.com/yimeng2026/garden-fcf) | FCF schema |
-| [garden-vo2](https://github.com/yimeng2026/garden-vo2) | 验收对象 |
+| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | FCF schema |
+| [garden-vo2](https://github.com/YIMENGLAOSHI/garden-vo2) | 验收对象 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
